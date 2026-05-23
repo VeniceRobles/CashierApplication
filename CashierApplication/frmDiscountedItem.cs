@@ -39,5 +39,17 @@ namespace CashierApplication
 
             lblChange.Text = item.getChange().ToString("0.00");
         }
+
+        private void logoutToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmLoginAccount loginForm = new frmLoginAccount();
+            loginForm.ShowDialog();
+            this.Hide();
+        }
+
+        private void exitApplicationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
     }
 }
